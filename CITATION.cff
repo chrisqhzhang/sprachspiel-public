@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below, with the version you used.
+title: "Sprachspiel: a reading and analysis workspace for branching game dialogue"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Chris Qihui
+version: 0.1.0
+license: GPL-3.0-only

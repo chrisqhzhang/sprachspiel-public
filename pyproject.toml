@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sprachspiel"
+version = "0.1.0"
+description = "Rebuild and read a game's branching dialogue as a research corpus, from your own copy of the game"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+authors = [{ name = "Chris Qihui Zhang" }]
+dependencies = []
+
+# Run from a clone with `python -m sprachspiel`: the viewer and reference files live beside the package.
+[tool.setuptools]
+packages = ["sprachspiel", "sprachspiel.pentiment"]

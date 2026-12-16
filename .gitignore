@@ -1,0 +1,15 @@
+# Everything generated from a game goes to build/. Never commit it.
+build/
+Pentiment_Data/
+Pentiment_Assets/
+site/
+*.conversationasset
+*.conversationbundle
+*.stringtablebundle
+*.questbundle
+*.globalvariablesbundle
+*.gamedatabundle
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/

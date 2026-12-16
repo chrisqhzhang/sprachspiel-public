@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprachspiel</title>
+<link rel="icon" type="image/svg+xml" href="icons/icon-light.svg" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/svg+xml" href="icons/icon-dark.svg" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css">
+<script>
+/* Resolve theme + accent before first paint. pref: auto|light|dark (migrates the old pm-theme key). */
+(function () {
+  var r = document.documentElement, pref = 'auto', acc = 'rotstift';
+  try {
+    pref = localStorage.getItem('ss-theme') || localStorage.getItem('pm-theme') || 'auto';
+    acc = localStorage.getItem('ss-accent') || 'rotstift';
+  } catch (e) {}
+  if (pref !== 'light' && pref !== 'dark') pref = 'auto';
+  var dark = pref === 'dark' || (pref === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  r.setAttribute('data-theme', dark ? 'dark' : 'light');
+  r.setAttribute('data-theme-pref', pref);
+  r.setAttribute('data-accent', acc);
+})();
+</script>
+<script src="config.js"></script>
+</head>
+<body>
+<noscript>Sprachspiel is an offline viewer and needs JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
